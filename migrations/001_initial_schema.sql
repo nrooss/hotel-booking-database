@@ -2,6 +2,7 @@
 -- PostgreSQL database dump
 --
 
+ Fwb1IsOdIPphmwNcL74CFJCIIEn6ubA2q8ayOTmZ8pydKg4jf4KTW1QJQuM6WKX
 
 -- Dumped from database version 19.0
 -- Dumped by pg_dump version 19.0
@@ -1861,4 +1862,5 @@ GRANT SELECT ON TABLE public.v_guest_booking_stats TO hotel_viewer;
 -- PostgreSQL database dump complete
 --
 
+ Fwb1IsOdIPphmwNcL74CFJCIIEn6ubA2q8ayOTmZ8pydKg4jf4KTW1QJQuM6WKX
 
