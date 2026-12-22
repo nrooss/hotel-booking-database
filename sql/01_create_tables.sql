@@ -1,0 +1,24 @@
+-- Проект: Система бронирования гостиничных номеров
+-- СУБД: PostgreSQL 19
+-- Назначение: создание структуры базы данных
+-- Автор: Набиев Руслан Артурович
+
+-- Основные таблицы:
+-- guests
+-- rooms
+-- bookings
+
+-- Дополнительные таблицы и связи:
+-- hotels
+-- room_types
+-- rate_plans
+-- services
+-- payments
+-- user_accounts
+-- app_roles
+-- user_roles
+-- booking_status_history
+-- audit_log
+-- booking_rooms
+-- booking_services
+-- booking_guests
